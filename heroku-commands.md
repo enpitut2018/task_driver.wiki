@@ -5,6 +5,7 @@ $ git remote add heroku https://git.heroku.com/task-driver.git
 $ git remote -v
 ```
 ## before deploying
+If you have changed asset files, you should use the following command before you deploy to heroku:
 ```
 $ docker-compose run web rails assets:precompile RAILS_ENV=production
 ```
