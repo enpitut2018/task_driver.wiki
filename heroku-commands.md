@@ -1,5 +1,5 @@
 # deploy
-## setting
+## setting for deploying to heroku
 ```
 $ git remote add heroku https://git.heroku.com/task-driver.git
 $ git remote -v
