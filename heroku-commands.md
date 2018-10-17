@@ -1,12 +1,12 @@
 # deploy to heroku
 
 ```
-$ git remote -v                #make sure that you have set heroku remote repository
+$ git remote -v #make sure that you have set heroku remote repository
 $ git push heroku
 ```
 
 # after deploying
 ## if you have changed database's table structure
 ```
-$ heroku run rails db:migrate  #migration after changed database setting
+$ heroku run rails db:migrate #migration after changed database setting
 ```
