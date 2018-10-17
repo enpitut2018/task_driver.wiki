@@ -10,6 +10,7 @@ If you have changed asset files, you should use the following command before you
 $ docker-compose run web rails assets:precompile RAILS_ENV=production
 ```
 ## deploy to heroku
+After you marged your chages to develop and master branches, push your changes to heroku at master branch.
 ```
 $ git push heroku
 ```
