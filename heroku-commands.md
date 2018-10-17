@@ -6,7 +6,7 @@ $ git remote -v
 ```
 ## before deploying
 ```
-$ docker-compose web rails assets:precompile RAILS_ENV=production
+$ docker-compose run web rails assets:precompile RAILS_ENV=production
 ```
 ## deploy to heroku
 ```
