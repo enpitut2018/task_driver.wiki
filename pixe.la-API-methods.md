@@ -22,8 +22,9 @@ A pixel is the smallest unit of pixe.la's graphs. A pixel represents user's acti
 ## `save_commitment(date)` method
 This method calls `update_pixel` method or `create_pixel` method depending on the situation.  
 
-## `update_pixel(date, quantity)` method
-
 ## `create_pixel(date)` method
-
+This method creates a new pixel of the given date.
+## `update_pixel(date, quantity)` method
+This method increments the quantity of the pixel of the given date.
 ## `get_pixel(date)` method
+This method read the quantity of the pixel of the given date.
