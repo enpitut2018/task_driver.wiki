@@ -19,11 +19,11 @@ and in a view,
 If the activity graph of the user hasn't been created, this method create a graph of the user.
 # methods related to pixel API
 A pixel is the smallest unit of pixe.la's graphs. A pixel represents user's activity of a day.
-## `save_commitment` method
+## `save_commitment(date)` method
 This method calls `update_pixel` method or `create_pixel` method depending on the situation.  
 
-## `update_pixel` method
+## `update_pixel(date, quantity)` method
 
-## `create_pixel` method
+## `create_pixel(date)` method
 
-## `get_pixel` method
+## `get_pixel(date)` method
